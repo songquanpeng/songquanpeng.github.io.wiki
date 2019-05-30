@@ -1,1 +1,1 @@
-## This is a backup version of (my blog)[https://songwonderful.github.io/].
+## This is a backup version of [my blog](https://songwonderful.github.io/).
